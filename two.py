@@ -1,3 +1,3 @@
-print("two")
+print("broooooooo")
 print("MOTHERRRRR")
-print("GAYYYYYYYYYYYYY")
+print("NOOOOOOOOOOOOOOOGAYYYYYYYYYYYYY")
